@@ -39,4 +39,4 @@ sukisu=
 # ==================== 虚拟化补丁 (Droidspaces) 的 tag/commit ====================
 # 与 custom 开关无关，虚拟化支持始终按此 ref 克隆 ravindu644/Droidspaces-OSS。
 # GKI 配置和补丁依据 Droidspaces-OSS v7.5.0 的 Kernel-Configuration.md。
-droidspaces=v7.5.0
+droidspaces=v7.6.0
